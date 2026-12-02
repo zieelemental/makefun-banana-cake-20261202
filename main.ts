@@ -1,7 +1,12 @@
-// One Pound, One Perfect Banana Cake
-// make.fun entry: writes a single classic one-pound banana cake recipe
-// to /output/entry.txt. Deterministic: no network, no randomness, no clock.
+// One Pound, One Perfect Banana Cake — make.fun entry.
+// Writes a single classic banana cake recipe to /output/entry.txt.
+// Node 22, standard library only: no network, no randomness, no clock.
+// The output is a fixed string, so every run is byte-identical:
+// one pound of each main ingredient, weighed in grams too, mixed
+// and baked once, with two variations and three fail-proof tips.
+
 import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 
 const RECIPE = `ONE-POUND BANANA CAKE
 
@@ -17,5 +22,7 @@ VARIATIONS: 1) Chocolate chip: fold in 100 g dark chips and 1 tsp cinnamon. 2) C
 
 TIPS: 1) Moist crumb: blackest bananas; stop mixing once the flour disappears. 2) Even rise: room-temperature butter and eggs, middle shelf, no peeking for 40 minutes. 3) Banana flavour: ripest bananas, a pinch of salt, rest overnight - flavour deepens.`;
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", RECIPE, "utf8");
+const OUTPUT_PATH = "/output/entry.txt";
+
+mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
+writeFileSync(OUTPUT_PATH, RECIPE, "utf8");

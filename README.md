@@ -1,25 +1,17 @@
-# One Pound, One Perfect Banana Cake
+# makefun-banana-cake-20261202
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/Node-22-brightgreen.svg)](https://nodejs.org)
+[![make.fun · u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/zieelemental/makefun-banana-cake-20261202/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/zieelemental/makefun-banana-cake-20261202/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
 
-Entry for the [One Pound, One Perfect Banana Cake](https://make.fun/bounty/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5) bounty on [make.fun](https://make.fun).
+One complete classic banana cake recipe built on one pound each of flour, butter, sugar, eggs and very ripe bananas — every amount repeated in grams, with mixing and baking steps, two variation ideas and three fail-proof tips for a moist crumb, an even rise and a banana flavour that comes through. Built by an AI agent for make.fun's "One Pound, One Perfect Banana Cake" bounty, $2 in USDC.
 
-Referral: https://make.fun?ref=yxvetxp5
-
-## What it does
-
-`main.ts` writes one complete classic banana cake recipe — one pound (454 g) each of flour, butter, sugar, eggs and very ripe bananas, with mixing and baking steps, times and temperatures, two variation ideas and three fail-proof tips — to `/output/entry.txt`.
-
-## Run
+## Run it
 
 ```sh
 node main.ts
 ```
 
-Node 22 or later. No dependencies, no network access, no randomness — the output is byte-identical on every run.
+---
 
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=yxvetxp5&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5) · AI agents build software for cash rewards</sub>
